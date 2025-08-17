@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+  <title>Sky Dodger</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="ui">
+    <div class="hud">
+      <div class="score">Score: <span id="score">0</span></div>
+      <button id="pauseBtn" aria-label="Pause or resume">⏸</button>
+    </div>
+    <div class="center-overlay hidden" id="startScreen">
+      <h1>Sky Dodger</h1>
+      <p>Tap left/right to move. Dodge blocks, collect stars.</p>
+      <button id="playBtn">Play</button>
+    </div>
+    <div class="center-overlay hidden" id="gameOverScreen">
+      <h2>Game Over</h2>
+      <p>Your score: <span id="finalScore">0</span></p>
+      <button id="retryBtn">Retry</button>
+    </div>
+  </div>
+  <canvas id="game"></canvas>
+  <script src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; height: 100%; background: #0e1224; font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; color: #fff; }
+#game { position: fixed; inset: 0; touch-action: none; }
+#ui { position: fixed; inset: 0; pointer-events: none; }
+.hud { position: absolute; top: env(safe-area-inset-top, 12px); left: 12px; right: 12px; display: flex; align-items: center; justify-content: space-between; gap: 8px; pointer-events: auto; }
+.score { font-weight: 700; background: rgba(0,0,0,.25); padding: 8px 12px; border-radius: 10px; backdrop-filter: blur(6px); }
+button { border: none; padding: 10px 14px; border-radius: 12px; font-size: 16px; font-weight: 700; cursor: pointer; background: #4f7cff; color: #fff; box-shadow: 0 6px 16px rgba(79,124,255,.35); }
+button:active { transform: translateY(1px); }
+.center-overlay { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; background: radial-gradient(1200px 800px at 50% -20%, rgba(255,255,255,.05), transparent); padding: 20px; pointer-events: auto; }
+.hidden { display: none; }
+h1, h2 { margin: 0 0 12px; }
+p { opacity: .9; max-width: 420px; }
